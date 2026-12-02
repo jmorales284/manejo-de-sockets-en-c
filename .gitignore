@@ -1,0 +1,5 @@
+# Binarios
+server
+client
+*.exe
+*.o
